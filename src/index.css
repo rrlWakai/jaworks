@@ -1,0 +1,23 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&family=JetBrains+Mono:wght@500&family=Inter:wght@400;500;600&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --font-display: "IBM Plex Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --color-brand: #005ac2;
+  --color-ink: #171f33;
+}
+
+body {
+  background: #ffffff;
+  color: var(--color-ink);
+}
+
+.container-shell {
+  @apply mx-auto w-full max-w-[1440px] px-4 md:px-12;
+}
+
+.section-title {
+  @apply font-display text-3xl font-bold md:text-5xl;
+}
